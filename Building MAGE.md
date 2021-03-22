@@ -1,0 +1,18 @@
+MAGE is written in C++20. To build it, use g++ version 9 or clang++ version 6 or later.
+
+Building MAGE on Ubuntu
+=======================
+I've tested this on Ubuntu 16.04 and Ubuntu 20.04. On Ubuntu 16.04 you'll need to manually install the above compilers; for Ubuntu 20.04, the pre-installed compilers should work fine.
+
+First, install the dependencies as follows:
+1. Run `apt install build-essential clang cmake libssl-dev libaio-dev`.
+2. Install version 0.63 of the the yaml-cpp library (https://github.com/jbeder/yaml-cpp), using the `-DYAML_BUILD_SHARED_LIBS=ON` option when running `cmake`.
+3. Install the tfhe library (https://github.com/tfhe/tfhe).
+4. Install version 3.6.0 of the Microsoft SEAL library (https://github.com/Microsoft/SEAL), using the `-DSEAL_USE_ZLIB=OFF -DBUILD_SHARED_LIBS=ON` option when running `cmake`.
+5. You may need to run `sudo ldconfig` to refresh the shared library cache.
+
+Once you've done this, you should be able to run `make`. Running `make` will produce a new directory called `bin/`, and a set of executables (including `mage`, `planner`, and `disassemble`) will be in that directory. If you see these executables and they run without crashing, then you've built MAGE successfully.
+
+Not on Ubuntu?
+==============
+You're welcome to try adapting the above build procedure to the particular system that you're using. But, to make things easier, I've also put together a Docker image with the appropriate build environment. In the root directory of this repository, run `docker build`. It's likely that I will publish a built image to Docker Hub soon. I'll also make an Azure image with the build environment public.
