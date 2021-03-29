@@ -1,5 +1,7 @@
 MAGE is written in C++20. To build it, use g++ version 9 or clang++ version 6 or later.
 
+**Attention OSDI 2021 artifact reviewers:** If you're also following the [README in the mage-scripts repository](https://github.com/ucbrise/mage-scripts), then you're encouraged to use a pre-built Azure instance instead of setting up a build environment locally. To do so, run `./magebench.py spawn -a 1` to create a single Azure instance with the appropriate environment. In the `~/work/mage` directory, you'll find the contents of this repository. In this directory, running `make` should work.
+
 Building MAGE on Ubuntu
 =======================
 I've tested this on Ubuntu 16.04 and Ubuntu 20.04. On Ubuntu 16.04 you'll need to manually install the above compilers; for Ubuntu 20.04, the pre-installed compilers should work fine.
@@ -15,4 +17,4 @@ Once you've done this, you should be able to run `make`. Running `make` will pro
 
 Not on Ubuntu?
 ==============
-You're welcome to try adapting the above build procedure to the particular system that you're using. But, to make things easier, I've also put together a Docker image with the appropriate build environment. In the root directory of this repository, run `docker build`. It's likely that I will publish a built image to Docker Hub soon. I'll also make an Azure image with the build environment public.
+You're welcome to try adapting the above build procedure to the particular system that you're using. But, to make things easier, I've also put together a Docker image with the appropriate build environment. In the root directory of this repository, run `docker build`. It's likely that I will publish an image to Docker Hub soon.
