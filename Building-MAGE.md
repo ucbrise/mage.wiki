@@ -17,4 +17,4 @@ Once you've done this, you should be able to run `make`. Running `make` will pro
 
 Not on Ubuntu?
 ==============
-You're welcome to try adapting the above build procedure to the particular system that you're using. But, to make things easier, I've also put together a Docker image with the appropriate build environment. In the root directory of this repository, run `docker build`. It's likely that I will publish an image to Docker Hub soon.
+You're welcome to try adapting the above build procedure to the particular system that you're using. If you're on the OSDI 2021 AEC, then see the note at the top of this page. It's likely that I'll also put together a Docker image with the appropriate build environment in the near future.
